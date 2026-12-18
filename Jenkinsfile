@@ -1,6 +1,9 @@
 pipeline {
     agent any
-
+        tools {
+        jdk 'JDK25'
+        maven 'Maven3'
+    }
     triggers {
         pollSCM('* * * * *')   // check GitHub every minute; build automatically on a new push
     }
